@@ -153,7 +153,7 @@ export function About() {
             <p className="mt-1 text-muted">at {experience[0].company}</p>
           </div>
           <p className="text-sm text-muted">
-            Also studying Software Engineering at African Leadership University.
+            BSc Software Engineering at African Leadership University: academic requirements completed, formal award expected July 2027.
           </p>
         </Reveal>
       </div>
