@@ -7,12 +7,12 @@ export const profile = {
   name: "Bella Melissa Ineza",
   firstName: "Bella",
   role: "Software Engineer",
-  tagline: "Application Development, APIs & Data Systems",
+  tagline: "Full-Stack Development, APIs & Data Systems",
   location: "Kigali, Rwanda",
   email: "melissaineza8@gmail.com",
   phone: "+250 786 963 530",
   available: true,
-  bio: "For 4+ years I've been building, maintaining and supporting production web platforms, APIs and data-driven systems. I design RESTful APIs and relational databases, ship through CI/CD, and keep applications reliable and fast in production.",
+  bio: "For 3 years I've been building, maintaining and supporting production web platforms, mobile applications, APIs and data-driven systems. I work across React and TypeScript frontends, RESTful APIs and relational databases, and ship through CI/CD. I also build applied machine learning tools with Python and FastAPI.",
   // TODO: replace with your real profile links
   github: "https://github.com/belladev250",
   linkedin: "https://www.linkedin.com/in/bella-melissa-094208214/",
@@ -23,7 +23,7 @@ export const profile = {
 };
 
 export const stats = [
-  { value: "4+", label: "Years building production systems" },
+  { value: "3", label: "Years building production systems" },
   { value: "5+", label: "Platforms shipped & maintained" },
   { value: "4", label: "Teams & organisations" },
 ];
@@ -36,11 +36,15 @@ export const skills: { group: string; items: string[] }[] = [
   },
   {
     group: "Frontend Development",
-    items: ["React", "Next.js", "Vue.js", "HTML5", "CSS3", "Responsive Design"],
+    items: ["React", "Redux", "Next.js", "Vue.js", "HTML5", "CSS3", "Responsive Design"],
   },
   {
     group: "Backend & APIs",
-    items: ["Node.js", "RESTful APIs", "API Integration", "Strapi", "JWT Authentication"],
+    items: ["Node.js", "FastAPI", "RESTful APIs", "API Integration", "Strapi", "JWT Authentication"],
+  },
+  {
+    group: "Machine Learning",
+    items: ["scikit-learn", "LightGBM", "SHAP", "Feature Engineering", "Model Evaluation"],
   },
   {
     group: "Databases & Data",
@@ -90,6 +94,19 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "PulseChain",
+    client: "Software Engineering capstone project",
+    year: "2026",
+    summary:
+      "A machine learning prototype that estimates the risk of late shipments in East African health supply chains. Trained on 2,317 historical shipments, it explains each prediction with SHAP and serves results through a FastAPI backend and a React dashboard.",
+    highlights: [
+      "Logistic Regression and LightGBM models, compared against a vendor-based baseline",
+      "38 unit tests and 49 integration checks, deployed over HTTPS",
+    ],
+    stack: ["Python", "FastAPI", "React", "LightGBM", "scikit-learn", "SHAP"],
+    status: "Prototype",
+  },
   {
     title: "HangaPitchfest Platform",
     client: "Pixeleye Ltd",
@@ -145,16 +162,15 @@ export const projects: Project[] = [
   },
 
   {
-    title: "Dock Tracking & Notification Platform",
-    client: "In development",
+    title: "OnDock: Dock Monitoring Mobile App",
+    client: "Pixeleye Ltd",
     year: "2026",
     summary:
-      "Backend APIs and automated event detection that power real-time logistics monitoring and alerts.",
-    highlights: ["Event detection and notifications", "Real-time logistics monitoring"],
+      "The frontend of a mobile app for logistics operations, integrated with backend APIs for real-time dock tracking and automated event notifications.",
+    highlights: ["Mobile app frontend", "Integration with the backend APIs"],
     stack: ["Flutter"],
     image: "/ondock.png",
     liveUrl: "https://on-dock-website.vercel.app/",
-    status: "In development",
   },
 ];
 
@@ -169,6 +185,7 @@ export const experience = [
       "Built HangaPitchfest from the ground up, supporting startup, investor, and mentor engagement",
       "Migrated the Genocide Research Hub from a legacy content system to a modern Strapi architecture.",
       "Delivered RwandaFoam's corporate website, owning frontend development and API integration.",
+      "Delivered the frontend of the OnDock mobile app and integrated it with the backend APIs.",
       "Maintained technical documentation and supported platform reliability across projects."
     ],
   },
@@ -210,8 +227,8 @@ export const experience = [
 export const education = [
   {
     school: "African Leadership University",
-    award: "Bachelor's in Software Engineering (in progress)",
-    period: "2023 – Present",
+    award: "BSc Software Engineering. Academic requirements completed; formal award expected July 2027.",
+    period: "2023 – 2026",
   },
   {
     school: "Rwanda Coding Academy",
