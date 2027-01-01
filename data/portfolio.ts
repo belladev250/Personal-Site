@@ -105,6 +105,7 @@ export const projects: Project[] = [
       "38 unit tests and 49 integration checks, deployed over HTTPS",
     ],
     stack: ["Python", "FastAPI", "React", "LightGBM", "scikit-learn", "SHAP"],
+    liveUrl: "https://pulsechain-x3es.onrender.com/",
     status: "Prototype",
   },
   {
